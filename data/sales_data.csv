@@ -1,0 +1,31 @@
+order_id,customer_id,customer_name,product,category,quantity,price,sales,order_date,city
+1001,C001,John,Laptop,Electronics,1,800,800,2025-01-05,Texas
+1002,C002,Sarah,Phone,Electronics,1,600,600,2025-01-06,California
+1003,C003,David,Tablet,Electronics,2,300,600,2025-01-07,Florida
+1004,C001,John,Mouse,Accessories,3,20,60,2025-01-08,Texas
+1005,C004,Emma,Keyboard,Accessories,2,50,100,2025-01-09,New York
+1006,C002,Sarah,Monitor,Electronics,1,250,250,2025-01-10,California
+1007,C005,Michael,Printer,Office,1,180,180,2025-01-11,Texas
+1008,C003,David,Laptop,Electronics,1,850,850,2025-01-12,Florida
+1009,C006,Olivia,Chair,Furniture,2,120,240,2025-01-13,Chicago
+1010,C007,James,Desk,Furniture,1,300,300,2025-01-14,Houston
+1011,C001,John,Phone,Electronics,1,650,650,2025-01-15,Texas
+1012,C004,Emma,Tablet,Electronics,1,320,320,2025-01-16,New York
+1013,C008,Sophia,Mouse,Accessories,4,25,100,2025-01-17,Boston
+1014,C005,Michael,Laptop,Electronics,1,900,900,2025-01-18,Texas
+1015,C009,Daniel,Monitor,Electronics,2,260,520,2025-01-19,Dallas
+1016,C002,Sarah,Keyboard,Accessories,1,60,60,2025-01-20,California
+1017,C010,Ava,Printer,Office,1,200,200,2025-01-21,Seattle
+1018,C006,Olivia,Desk,Furniture,1,350,350,2025-01-22,Chicago
+1019,C003,David,Phone,Electronics,1,700,700,2025-01-23,Florida
+1020,C001,John,Chair,Furniture,2,140,280,2025-01-24,Texas
+1021,C007,James,Mouse,Accessories,5,18,90,2025-01-25,Houston
+1022,C008,Sophia,Laptop,Electronics,1,950,950,2025-01-26,Boston
+1023,C004,Emma,Monitor,Electronics,1,275,275,2025-01-27,New York
+1024,C005,Michael,Phone,Electronics,1,720,720,2025-01-28,Texas
+1025,C009,Daniel,Desk,Furniture,1,400,400,2025-01-29,Dallas
+1026,C010,Ava,Keyboard,Accessories,2,55,110,2025-01-30,Seattle
+1027,C006,Olivia,Tablet,Electronics,1,350,350,2025-02-01,Chicago
+1028,C007,James,Printer,Office,1,210,210,2025-02-02,Houston
+1029,C008,Sophia,Chair,Furniture,2,150,300,2025-02-03,Boston
+1030,C001,John,Laptop,Electronics,1,880,880,2025-02-04,Texas
